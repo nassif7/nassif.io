@@ -11,12 +11,12 @@ export const profile: Profile = {
   intro:
     'I care about good design and useful apps. I like working across the whole product to make everyday tasks easier, without adding complexity.',
   aboutLede: [
-    'I build products end to end — the flow, the interface, the data, the release. ',
+    'I build products end to end: the flow, the interface, the data, the release. ',
     'Not frontend. Not backend. The whole thing.',
   ],
   aboutBody: [
-    'Eight years of building software across corporate platforms, startups, and independent projects. Most of that time has been spent where design and engineering meet — component libraries, configurable forms, real-time interfaces — the places where a product either holds together or quietly doesn’t.',
-    'I started in Berlin in 2016, learned web development at ReDI School, and taught it there a few months later. The habit stuck: <strong>learn it properly, then hand it over.</strong> I still work that way — understanding the whole system before touching one layer of it.',
+    "Eight years of building software across corporate platforms, startups, and independent projects. Most of that time has been spent where design and engineering meet: component libraries, configurable forms, real-time interfaces. The places where a product either holds together or quietly doesn’t.",
+    'I started in Berlin in 2016, learned web development at ReDI School, and taught it there a few months later. The habit stuck: <strong>learn it properly, then hand it over.</strong> I still work that way, understanding the whole system before touching one layer of it.',
     'AI-native in my workflow, grounded in the fundamentals. I care as much about the person on the other side of the screen as about the architecture behind it. Outside of work: reading, writing, chess, bouldering, football, F1, and photography.',
   ],
   languages: [

@@ -9,7 +9,7 @@ export const timeline: TimelineEntry[] = [
   { start: 2017, end: 2019, title: 'Software Engineer', org: 'kloeckner.i', kind: 'work', summary: 'Shipped web applications across Phoenix, Rails, Ember and Vue.js; introduced automated testing and led production releases.' },
   { start: 2017, end: 2017, title: 'Volunteer instructor', org: 'ReDI School of Digital Integration', kind: 'volunteer', summary: 'Taught web development fundamentals to students with refugee and migration backgrounds.' },
   { start: 2016, end: 2017, title: 'Creative Web Dev / React', org: 'ReDI School', kind: 'education' },
-  { start: 2016, end: 2017, title: 'Content moderator', org: 'Arvato Bertelsmann', kind: 'work', summary: 'Moderated Arabic-language online content — first job in Berlin.' },
+  { start: 2016, end: 2017, title: 'Content moderator', org: 'Arvato Bertelsmann', kind: 'work', summary: 'Moderated Arabic-language online content, first job in Berlin.' },
   { start: 2006, end: 2009, title: 'B.Sc. Information Technology', org: 'Syrian Virtual University', kind: 'education' },
   { start: 2002, end: 2005, title: 'Diploma, Computer Science', org: 'Tishreen University', kind: 'education' },
 ]

@@ -44,22 +44,6 @@ export type Project = {
   sections?: CaseSection[]
 }
 
-export type Topic = string
-
-export type Post = {
-  slug: string
-  title: string
-  /** ISO date */
-  date: string
-  topic: Topic
-  dek: string
-  featured?: boolean
-  /** HTML paragraphs */
-  body: string[]
-  /** plain-text opening of the body (precomputed for list pages) */
-  opening?: string
-}
-
 export type TimelineEntry = {
   start: number
   end: number | null

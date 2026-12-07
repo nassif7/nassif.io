@@ -18,7 +18,6 @@ export const STACK_ITEMS = [
   { name: 'Vercel', role: 'Deployment', icon: 'SiVercel' },
 ] as const
 
-export const WRITING_TAGS = ['Politics', 'Philosophy', 'Tech & Society', 'General'] as const
 
 export const CONTACT_ITEMS = [
   { type: 'Email', value: 'n_nassif@icloud.com', action: 'Write', href: 'mailto:n_nassif@icloud.com' },

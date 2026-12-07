@@ -3,10 +3,7 @@ export type NavItem = { label: string; href: string; action?: 'contact' }
 export const site = {
   title: 'Nassif Nassif',
   nav: [
-    { label: 'Writing', href: '/writing' },
-    { label: 'About', href: '/about' },
-    // opens the contact modal; there is no /contact page
-    { label: 'Contact', href: '#contact', action: 'contact' },
+    { label: 'Studio', href: 'https://studio.nassif.pro' },
   ] as NavItem[],
   footerQuote: 'Built with love, shipped with hope',
 }
