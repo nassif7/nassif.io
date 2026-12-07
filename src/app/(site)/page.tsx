@@ -8,7 +8,6 @@ export default async function Home() {
   const [profile, timeline] = await Promise.all([getProfile(), getTimeline()])
   const [headline, secondLine] = profile.headline
   const displaySecondLine = secondLine.replace(/,\s*$/, '')
-  const [lede, ledeMuted] = profile.aboutLede
 
   return (
     <div className={styles.canvas}>
@@ -23,16 +22,9 @@ export default async function Home() {
             </div>
           </section>
 
-          <section className={styles.about} aria-label="About">
-            <p className={styles.aboutLede}>{lede}<em>{ledeMuted}</em></p>
-            <div className={styles.aboutProse}>
-              {profile.aboutBody.map((html, i) => <p key={i} dangerouslySetInnerHTML={{ __html: html }} />)}
-            </div>
-          </section>
-
           <section className={styles.timeline} aria-labelledby="timeline-title">
             <div className={styles.sectionHead}>
-              <div><h2 id="timeline-title">Selected Chapters</h2></div>
+              <h2 id="timeline-title">Selected Chapters</h2>
             </div>
             <ol className={styles.entries}>
               {timeline.map(entry => (
