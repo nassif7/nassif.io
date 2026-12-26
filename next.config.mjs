@@ -12,6 +12,8 @@ const nextConfig = {
   },
   async rewrites() {
     return [
+      // Standalone page, served without the site layout
+      { source: '/2026', destination: '/2026.html' },
       { source: '/ingest/static/:path*', destination: 'https://eu-assets.i.posthog.com/static/:path*' },
       { source: '/ingest/array/:path*', destination: 'https://eu-assets.i.posthog.com/array/:path*' },
       { source: '/ingest/:path*', destination: 'https://eu.i.posthog.com/:path*' },
