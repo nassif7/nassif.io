@@ -23,6 +23,9 @@ export function Header({ current, large }: { current?: string; large?: boolean }
   const links = () => site.nav.map(item =>
     item.action === 'contact' ? (
       <ContactTrigger key={item.label}>{item.label}</ContactTrigger>
+    ) : item.standalone ? (
+      // A static file outside the app router, so it needs a full page load
+      <a key={item.href} href={item.href}>{item.label}</a>
     ) : (
       <Link key={item.href} href={item.href} aria-current={current === item.href ? 'page' : undefined}>
         {item.label}
