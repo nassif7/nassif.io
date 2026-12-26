@@ -248,7 +248,11 @@ h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1}
 <body>
 
 <style>
-.tag{padding:20px 0 16px;margin-bottom:18px;border-bottom:2px solid var(--ink);display:grid;grid-template-columns:1fr auto;gap:24px 40px;align-items:end}
+.sitenav{display:flex;justify-content:space-between;gap:16px;padding-top:8px;font-family:var(--display);font-weight:600;font-size:16px;letter-spacing:.08em;text-transform:uppercase}
+.sitenav a{color:var(--muted);text-decoration:none;padding:8px 0}
+.sitenav a:hover{color:var(--ink);text-decoration:underline}
+.sitenav a:focus-visible{outline:3px solid var(--inner);outline-offset:2px}
+.tag{padding:12px 0 16px;margin-bottom:18px;border-bottom:2px solid var(--ink);display:grid;grid-template-columns:1fr auto;gap:24px 40px;align-items:end}
 .tag h1{font-size:clamp(46px,8vw,84px);font-weight:800;letter-spacing:-.01em;text-transform:uppercase}
 .tag h1 span{color:var(--inner)}
 .tag .lede{max-width:36em;margin:8px 0 0;font-size:16px}
@@ -261,6 +265,10 @@ h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1}
 @media (max-width:700px){.tag{grid-template-columns:1fr}.card{justify-self:start}}
 </style>
 <header class="wrap">
+  <nav class="sitenav" aria-label="Main">
+    <a href="/">&larr; nassif.pro</a>
+    <a href="https://studio.nassif.pro">Studio &rarr;</a>
+  </nav>
   <div class="tag">
     <div>
       <h1>Route <span>2026</span></h1>
